@@ -105,14 +105,13 @@ title: 앱 Code와 CLI, 뭐가 다르고 뭘 고를까
 - ☐ 앱 입력창에서 `/`를 눌러 보기: CLI에서 쓰던 명령 중 무엇이 보이고 무엇이 없는지 메모
 - ☐ CLI 되돌리기(`Esc` 두 번)를 직접 해 보기
 
-### 5단계. Windows에서 한 번 (40분, 필수)
+### 5단계. Windows 대비 (20분)
 
-수강생 대부분이 Windows입니다. Windows PC를 빌려 한 번 해 봅니다. 자세한 목록과 자주 나는 오류는 [Windows 수강생 안내](windows.html)에 있습니다.
+강사에게 Windows가 없어도 됩니다. [Windows 수강생 안내](windows.html)의 "자주 나는 오류"를 한 번 읽어 두고, "강사에게 Windows가 없을 때" 순서대로 준비합니다.
 
-- ☐ 데스크톱 앱 설치 → Code 탭 → 폴더 열기
-- ☐ CLI 설치: PowerShell에서 `irm https://claude.ai/install.ps1 | iex` → `claude --version`으로 확인
-- ☐ 설치가 막히면 `claude doctor` 결과 캡처
-- ☐ 회사 노트북처럼 설치가 막힌 환경에서는 앱 Code로 안내한다는 원칙 확인
+- ☐ Windows 페이지를 읽고, 당일 열어 둘 탭으로 북마크
+- ☐ 먼저 신청한 Windows 수강생 1~2명에게 사전 점검을 하루 일찍 부탁
+- ☐ 사전 점검 캡처 중 오프닝에서 보여 줄 Windows 화면 고르기 (개인 정보 가리기)
 
 ### 6단계. 수업 자료로 정리 (30분)
 

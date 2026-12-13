@@ -59,7 +59,7 @@ Windows 수강생에게는 [Windows 수강생 안내](windows.html)의 공지 �
 ### 강사 사전 준비
 
 - ☐ [code-vs-cli 페이지](code-vs-cli.html)의 "강사가 미리 공부하고 테스트할 것" 1~6단계
-- ☐ [Windows 페이지](windows.html)의 "강사가 Windows에서 미리 해 볼 것"
+- ☐ [Windows 페이지](windows.html)의 "강사에게 Windows가 없을 때" 준비
 - ☐ 시연용 Claude 계정: 세션 목록을 비워 두고, 시연 중 개인 정보가 보이지 않게 정리
 - ☐ 시연 예시 상품 1개 정하기 (이 가이드는 "보습 립밤 3종 기획세트, 15,900원"을 씀)
 - ☐ 완성본 '후킹 첫 줄 생성기'를 미리 만들어 두기 (시연이 꼬이면 이걸로 보여 줌)
