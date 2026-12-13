@@ -26,7 +26,7 @@ title: Windows 수강생 안내와 자주 나는 오류
 | [앱] 새 세션 | `Ctrl+N` | `Cmd+N` |
 | [앱] 모드 바꾸기 | 입력창 아래 모드 선택 (`Ctrl+Shift+M`) | 입력창 아래 모드 선택 (`Cmd+Shift+M`) |
 | [CLI] 터미널 | **PowerShell** (시작 메뉴에서 "PowerShell", x86 붙은 것 말고) | 터미널 앱 |
-| [CLI] 설치 명령 | `irm https://claude.ai/install.ps1 \| iex` | `curl -fsSL https://claude.ai/install.sh \| bash` |
+| [CLI] 설치 명령 | PowerShell용 한 줄 (아래 사전 점검 참고) | 터미널용 한 줄 (진행 가이드 사전 점검 참고) |
 | [CLI] 이미지 붙여 넣기 | `Alt+V` | `Ctrl+V` |
 | [CLI] 줄 바꿈 | `Ctrl+J` (Windows Terminal 최신판은 `Shift+Enter`도 됨) | `Shift+Enter` |
 | [CLI] 모드 바꾸기 | `Shift+Tab` (안 되면 `Alt+M`) | `Shift+Tab` |
@@ -78,7 +78,7 @@ CLI를 고른 Windows 수강생에게는 아래를 추가로 보냅니다.
 | 오류 문구 | 원인 | 해결 |
 | --- | --- | --- |
 | `'irm' is not recognized` | 명령 프롬프트(CMD)에 PowerShell 명령을 넣음 | PowerShell을 열어 다시 |
-| `'&&' is not a valid statement separator` | PowerShell에 CMD 명령을 넣음 | `irm ... \| iex` 명령 사용 |
+| `'&&' is not a valid statement separator` | PowerShell에 CMD 명령을 넣음 | 사전 점검의 PowerShell 명령 사용 |
 | `parameter name 'fsSL'`, `'bash' is not recognized` | Mac용 명령을 넣음 | Windows용 명령 사용 |
 | `does not support 32-bit Windows` | "Windows PowerShell (x86)"을 엶 | x86이 없는 PowerShell을 열기 |
 
