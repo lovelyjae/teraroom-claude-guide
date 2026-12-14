@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>클로드 왕초보 실무편 · 맛보기</title>
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:G;src:url(assets/fonts/GmarketSansLight.woff) format("woff");font-weight:300}
+@font-face{font-family:G;src:url(assets/fonts/GmarketSansMedium.woff) format("woff");font-weight:500}
+@font-face{font-family:G;src:url(assets/fonts/GmarketSansBold.woff) format("woff");font-weight:700}
+:root{--blue:#1E3FE0;--red:#FF4A2D;--yel:#FFE14D;--ink:#111;--w:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#d9d9d9}
+body{font-family:G,sans-serif;word-break:keep-all;color:var(--ink);display:flex;flex-direction:column;align-items:center;gap:28px;padding:28px 0}
+.wrap{width:min(92vw,540px);aspect-ratio:4/5;position:relative;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.c{position:absolute;left:0;top:0;width:1080px;height:1350px;transform-origin:0 0;padding:90px 84px;display:flex;flex-direction:column;overflow:hidden}
+.c[data-bg=blue]{background:var(--blue);color:var(--w)}
+.c[data-bg=red]{background:var(--red);color:var(--w)}
+.c[data-bg=yellow]{background:var(--yel)}
+.c[data-bg=white]{background:var(--w)}
+.c[data-bg=black]{background:var(--ink);color:var(--w)}
+.tag{display:inline-block;align-self:flex-start;font:700 30px G;padding:10px 18px;background:var(--ink);color:var(--w)}
+.c[data-bg=blue] .tag,.c[data-bg=black] .tag,.c[data-bg=red] .tag{background:var(--w);color:var(--ink)}
+.pg{position:absolute;right:84px;top:96px;font:500 26px G;opacity:.55}
+h1{font:700 128px/1.12 G;letter-spacing:-4px}
+h2{font:700 80px/1.18 G;letter-spacing:-2px}
+h3{font:700 44px/1.3 G}
+p{font:500 38px/1.5 G}
+.lt{font-weight:300}
+.grow{flex:1}
+em{font-style:normal;background:linear-gradient(transparent 60%,var(--yel) 0)}
+.c[data-bg=yellow] em{background:linear-gradient(transparent 60%,#fff 0)}
+.c[data-bg=blue] em,.c[data-bg=black] em{background:none;color:var(--yel)}
+.lock{position:relative;display:inline-block}
+.lock>.bl{filter:blur(11px);user-select:none;pointer-events:none}
+.lock>.key{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);white-space:nowrap;font:700 28px G;background:var(--ink);color:var(--w);padding:10px 20px}
+.c[data-bg=black] .lock>.key{background:var(--yel);color:var(--ink)}
+table{border-collapse:collapse;width:100%}
+td,th{text-align:left;padding:22px 10px;border-bottom:4px solid currentColor;font:500 36px/1.4 G;vertical-align:top}
+th{font-size:28px;opacity:.7}
+.strike{position:relative;display:inline-block}
+.strike::after{content:"";position:absolute;left:-6px;right:-6px;top:48%;height:6px;background:var(--red);opacity:.9}
+.c[data-bg=red] .strike::after{background:var(--ink)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.box{border:6px solid currentColor;padding:30px 32px}
+.box h3{margin-bottom:10px}
+.box p{font-size:32px}
+.card{background:var(--ink);color:var(--w);padding:34px 36px}
+.card h3{color:var(--yel)}
+.card p{font-size:32px}
+.n{font:700 54px G;color:var(--yel);margin-right:18px}
+.foot{font:300 24px/1.5 G;opacity:.75}
+.big0{font:700 380px/0.8 G;letter-spacing:-20px;opacity:.12;position:absolute;right:50px;bottom:40px}
+</style>
+</head>
+<body>
+
+<!-- 1 표지 -->
+<div class="wrap"><section class="c" data-bg="blue">
+  <span class="tag">TERAROOM × CLAUDE 1기</span>
+  <span class="pg">맛보기 1/8</span>
+  <div class="grow"></div>
+  <p class="lt" style="font-size:44px;margin-bottom:26px">클로드, 써 봤는데</p>
+  <h1>왜 안<br>됐을까?</h1>
+  <div class="grow"></div>
+  <p style="font-size:40px">클로드 왕초보 실무편</p>
+  <p class="lt">12.21 MON 20:00 · 라이브 4시간</p>
+</section></div>
+
+<!-- 2 이런 분 -->
+<div class="wrap"><section class="c" data-bg="white">
+  <span class="tag">이런 분이 오세요</span>
+  <span class="pg">2/8</span>
+  <div class="grow"></div>
+  <h2>① 뭐라고 시켜야 할지<br>모르겠는 분</h2>
+  <div style="height:70px"></div>
+  <h2>② 만들어는 봤는데<br>결국 안 쓰게 된 분</h2>
+  <div class="grow"></div>
+  <p style="font-size:48px">왜 안 됐는지, <em>같이</em> 알려 드릴게요.</p>
+</section></div>
+
+<!-- 3 자주 받는 질문 -->
+<div class="wrap"><section class="c" data-bg="yellow">
+  <span class="tag">제일 많이 받는 질문</span>
+  <span class="pg">3/8</span>
+  <div style="height:60px"></div>
+  <h2 style="font-size:70px">Q. 내 사용량은<br>왜 이렇게 빨리 닳죠?</h2>
+  <div style="height:34px"></div>
+  <p><b>이유 1.</b> 한 대화에 여러 일을 쌓았다.<br><span class="lt">답할 때마다 대화 전체를 다시 읽거든요.</span></p>
+  <p style="margin-top:14px"><span class="lock"><span class="bl">이유 2~5. 사진 크기와 모델 고르기, 설명서 길이</span><span class="key">나머지 4개는 수업에서</span></span></p>
+  <div class="grow"></div>
+  <h2 style="font-size:70px">Q. 남들은 잘 된다는데<br>내 AI는 왜 멍청하죠?</h2>
+  <div style="height:30px"></div>
+  <p>AI가 멍청한 게 아니라,<br><span class="lock"><span class="bl">일을 맡기는 순서가 조금 다른 것뿐</span><span class="key">답은 첫 5분에</span></span></p>
+</section></div>
+
+<!-- 4 안 된 이유 5개 -->
+<div class="wrap"><section class="c" data-bg="red">
+  <span class="tag">안 된 이유는 대부분 이 다섯 가지</span>
+  <span class="pg">4/8</span>
+  <div class="grow"></div>
+  <table>
+    <tr><td><span class="strike">뭐라고 시켜야 할지 몰랐다</span></td><td>1교시</td></tr>
+    <tr><td><span class="strike">한 줄로만 부탁했다</span></td><td>2교시</td></tr>
+    <tr><td><span class="strike">화면을 안 정하고 맡겼다</span></td><td>3교시</td></tr>
+    <tr><td><span class="strike">한 번 만들고 끝냈다</span></td><td>4교시</td></tr>
+    <tr><td><span class="strike">뭘 만들지 안 정하고 시작했다</span></td><td>5교시</td></tr>
+  </table>
+  <div class="grow"></div>
+  <p style="font-size:44px">한 교시에 하나씩, <b>직접 고쳐 봅니다.</b></p>
+</section></div>
+
+<!-- 5 맛보기: 5칸 부탁문 -->
+<div class="wrap"><section class="c" data-bg="white">
+  <span class="tag">2교시 맛보기 · 5칸 부탁문</span>
+  <span class="pg">5/8</span>
+  <div style="height:50px"></div>
+  <h2 style="font-size:66px">"써 줘" 한 줄 대신<br>다섯 칸을 채웁니다</h2>
+  <div style="height:36px"></div>
+  <table>
+    <tr><th>칸</th><th>립밤 예시</th></tr>
+    <tr><td><b>1 무엇을</b></td><td>스레드 제휴 글 첫 줄</td></tr>
+    <tr><td><b>2 누구를 위해</b></td><td>입술 각질로 고민하는 20~30대</td></tr>
+    <tr><td><b>3 넣는 것</b></td><td><span class="lock"><span class="bl">상품 정보 몇 가지</span><span class="key">수업에서</span></span></td></tr>
+    <tr><td><b>4 ????</b></td><td><span class="lock"><span class="bl">결과 모양을 정하는 칸</span><span class="key">수업에서</span></span></td></tr>
+    <tr><td><b>5 ????</b></td><td><span class="lock"><span class="bl">빠지면 못 쓰는 조건 칸</span><span class="key">수업에서</span></span></td></tr>
+  </table>
+  <div class="grow"></div>
+  <p>결과가 가장 크게 달라지는 칸은 <em>4번과 5번</em>.</p>
+</section></div>
+
+<!-- 6 맛보기: 자동화 -->
+<div class="wrap"><section class="c" data-bg="yellow">
+  <span class="tag">6·7교시 맛보기 · 제휴 자동화</span>
+  <span class="pg">6/8</span>
+  <div style="height:50px"></div>
+  <h2 style="font-size:66px">4시간 뒤,<br>하루가 이렇게 돕니다</h2>
+  <div style="height:40px"></div>
+  <div class="grid">
+    <div class="card"><h3>저녁 10분</h3><p>상품 고르기 → 후기 요약 → 글 3개 읽고 "승인"</p></div>
+    <div class="card"><h3>다음 날 낮</h3><p>정해 둔 시간에 스레드에 자동 게시</p></div>
+    <div class="card"><h3>아침 9시</h3><p>어제 성과가 메일로 도착</p></div>
+    <div class="card"><h3>메일 보고</h3><p>하나만 바꾸기</p></div>
+  </div>
+  <div class="grow"></div>
+  <p>사람이 하는 일은 <em>고르고, 승인하고, 하나 바꾸기</em>뿐.</p>
+  <p class="foot" style="margin-top:18px">* 쿠팡 파트너스 API 연동은 파트너스 최종 승인 회원 기준입니다. 승인 전이면 링크를 직접 만들어 같은 흐름으로 따라옵니다.<br>* 승인한 글만 올라갑니다. 수익을 보장하지 않습니다.</p>
+</section></div>
+
+<!-- 7 손에 남는 것 -->
+<div class="wrap"><section class="c" data-bg="black">
+  <span class="tag">4시간 뒤 손에 남는 것</span>
+  <span class="pg">7/8</span>
+  <div class="grow"></div>
+  <p style="font-size:42px;line-height:1.9">
+    <span class="n">1</span>내 반복 업무 3개<br>
+    <span class="n">2</span>5칸 부탁문<br>
+    <span class="n">3</span>앱 화면 스케치<br>
+    <span class="n">4</span>세 번 고친 내 앱<br>
+    <span class="n">5</span>기능설명서 1장<br>
+    <span class="n">6</span>쿠팡 링크 · 후기 글감 자동으로<br>
+    <span class="n">7</span>스레드 자동 게시 · 아침 성과 메일
+  </p>
+  <div class="grow"></div>
+  <p class="lt">시작 폴더를 드립니다.<br>설명서와 도우미가 미리 들어 있어, 받자마자<br><em>수익 관점으로</em> 일하는 클로드가 됩니다.</p>
+</section></div>
+
+<!-- 8 신청 -->
+<div class="wrap"><section class="c" data-bg="blue">
+  <span class="tag">TERAROOM × CLAUDE 1기</span>
+  <span class="pg">8/8</span>
+  <div class="grow"></div>
+  <h2 style="font-size:96px">코딩 몰라도,<br>말로 만듭니다.</h2>
+  <div style="height:50px"></div>
+  <p>· 12.21 MON 20:00 라이브 4시간<br>· 라이브 뒤 2주 과제로 내 것 완성<br>· Windows · Mac 모두 OK</p>
+  <div class="grow"></div>
+  <p style="font-size:46px"><b>tera-room.com</b></p>
+  <p class="lt">클로드 왕초보 실무편</p>
+</section></div>
+
+<script>
+function fit(){document.querySelectorAll('.wrap').forEach(w=>{w.firstElementChild.style.transform='scale('+(w.clientWidth/1080)+')'})}
+addEventListener('resize',fit);fit();
+if(location.search.includes('card')){document.body.style.cssText='padding:0;gap:0;background:none';document.querySelectorAll('.wrap').forEach(w=>{w.style.width='1080px';w.style.boxShadow='none'});const n=new URLSearchParams(location.search).get('card');if(n)document.querySelectorAll('.wrap').forEach((w,k)=>{if(k+1!=n)w.style.display='none'});fit()}
+</script>
+</body>
+</html>
