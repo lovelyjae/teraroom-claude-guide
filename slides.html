@@ -50,7 +50,7 @@ tr.now td{background:var(--yel);color:var(--ink)}
 .strike{position:relative}
 .strike.on::after{content:"";position:absolute;left:-8px;right:-8px;top:44%;height:8px;background:var(--red);animation:st .5s ease-out both;transform-origin:left}
 section[data-bg=red] .strike.on::after{background:var(--ink)}
-#sched td{padding:8px 22px;font-size:29px}#sched th{padding:8px 22px}
+#sched td{padding:6px 22px;font-size:27px}#sched th{padding:8px 22px}
 #quiz .choice{padding:14px 26px;font-size:34px}#quiz+.result{font-size:42px;padding:18px 30px}
 p.strike{align-self:flex-start}
 .mono{font-family:Consolas,Menlo,monospace!important}
@@ -119,6 +119,47 @@ aside.notes{display:none}
   <aside class="notes">입장하는 동안 이 화면을 띄워 둡니다.
 소리 확인: "제 목소리 들리시면 채팅에 '입장 완료' 써 주세요."
 화면 공유 글자는 125~150%로 키워 둡니다.</aside>
+</section>
+
+<section class="s" data-bg="black" data-t="0교시 표지">
+  <div class="kick"><b>0교시</b>19:00 ~ 19:50 · 설치 클리닉</div>
+  <div class="grow"></div>
+  <h1>설치부터<br>같이 해요</h1>
+  <p>사전 점검을 못 하셨거나 중간에 막힌 분은 <em>일찍 들어와 주세요.</em></p>
+  <p class="lt">다 끝낸 분은 20:00에 들어오시면 됩니다.</p>
+  <div class="num">0</div>
+  <aside class="notes">설치는 수업 중에 하면 4시간이 무너집니다. 본 수업 전 50분을 설치 전용으로 엽니다(운영자와 확정 필요).
+같은 내용을 사전 점검 공지(12/18까지)로 먼저 보내고, 여기서는 못 한 사람만 챙깁니다.
+화면 공유는 Windows 기준으로(W 버튼).</aside>
+</section>
+
+<section class="s" data-bg="white" data-t="0-1 설치 체크">
+  <div class="kick"><b>0-1</b>하나씩 눌러 체크하세요</div>
+  <div class="ck">
+    <div class="check"><i></i>Claude 유료 플랜 (Pro 이상) · 무료 플랜은 Code를 못 씀</div>
+    <div class="check"><i></i>Claude 데스크톱 앱 설치·로그인 · claude.com/download</div>
+    <div class="check"><i></i>시작 폴더 claude-class.zip 받아서 <span data-os="win"><span class="mono">C:\claude-class</span></span><span data-os="mac">바탕화면</span>에 풀기</div>
+    <div class="check"><i></i>앱 왼쪽 위 Code 탭 → 폴더 아이콘 → Open folder… → claude-class</div>
+    <div class="check"><i></i>"안녕"을 보내고 답이 오는지 확인</div>
+    <div class="check"><i></i>파이썬 설치 (6·7교시용) · <span data-os="win">Microsoft Store에서 Python</span><span data-os="mac">터미널에 python3 → 설치 안내</span></div>
+    <div class="check"><i></i>(선택) 쿠팡 API 키 · Threads 토큰 · Gmail 앱 비밀번호를 .env에</div>
+  </div>
+  <div class="sig">체크 <span class="ckn">0</span>/7 · 끝나면 채팅에 <span>설치 완료</span></div>
+  <aside class="notes">1~5번은 필수, 6번은 6·7교시 실습용, 7번은 가능한 사람만.
+CLI를 고른 사람은 4번 대신 설치 명령(Windows PowerShell: irm https://claude.ai/install.ps1 | iex). 자세한 건 Windows 안내 페이지.
+7번 상세: 자동화 상세 안내 페이지의 사전 준비.</aside>
+</section>
+
+<section class="s" data-bg="red" data-t="0-2 설치 막힐 때">
+  <div class="kick"><b>설치가 막히면</b></div>
+  <table style="font-size:31px">
+    <tr><td>Code 탭이 없다 / 막혀 있다</td><td>무료 플랜인지 확인. Pro 이상이어야 합니다</td></tr>
+    <tr><td>회사 노트북이라 설치가 안 된다</td><td>보안을 우회하지 말고 개인 PC로. 어려우면 오류 캡처를 카톡방에</td></tr>
+    <tr><td>설치 중 0x80073D28 · 0x80073CF6</td><td>재부팅 후 다시 설치. 회사 PC면 IT팀 허용 필요</td></tr>
+    <tr><td>폴더가 OneDrive 바탕 화면 안에 있다</td><td>C 드라이브 바로 아래(<span class="mono">C:\claude-class</span>)로 옮기기</td></tr>
+    <tr><td>python을 찾을 수 없다</td><td>설치 후 창을 닫고 새로 열기. 그래도 안 되면 Claude에게 "파이썬 설치 확인해 줘"</td></tr>
+  </table>
+  <p class="lt">10분 안에 안 풀리면 오늘은 강사 화면을 따라 보고, 끝나고 따로 봐 드립니다.</p>
 </section>
 
 <section class="s" data-bg="yellow" data-t="Q 토큰이 빨리 닳는 이유">
@@ -193,6 +234,7 @@ aside.notes{display:none}
   <div class="kick"><b>오늘 시간표</b>지금 시간이 노랗게 표시됩니다</div>
   <table id="sched">
     <tr><th>시각</th><th>내용</th><th>확인 신호</th></tr>
+    <tr data-from="19:00" data-to="19:50"><td>19:00</td><td>0교시 설치 클리닉 (필요한 분만)</td><td>설치 완료</td></tr>
     <tr data-from="20:00" data-to="20:15"><td>20:00</td><td>오프닝 · 도구 고르기</td><td>0 완료</td></tr>
     <tr data-from="20:15" data-to="20:40"><td>20:15</td><td>1교시 클로드랑 친해지기</td><td>1-1 ~ 1-3</td></tr>
     <tr data-from="20:40" data-to="21:10"><td>20:40</td><td>2교시 부탁 잘하는 법</td><td>2-1 ~ 2-3</td></tr>
@@ -201,7 +243,7 @@ aside.notes{display:none}
     <tr data-from="21:35" data-to="22:20"><td>21:35</td><td>4교시 말로 내 앱 만들기</td><td>4-1 ~ 4-4</td></tr>
     <tr data-from="22:20" data-to="22:30"><td>22:20</td><td>쉬는 시간</td><td></td></tr>
     <tr data-from="22:30" data-to="22:45"><td>22:30</td><td>5교시 기능설명서 1장</td><td>5-1 ~ 5-2</td></tr>
-    <tr data-from="22:45" data-to="23:10"><td>22:45</td><td>6교시 쿠팡 링크 자동으로</td><td>6-1 ~ 6-3</td></tr>
+    <tr data-from="22:45" data-to="23:10"><td>22:45</td><td>6교시 쿠팡 링크 · 후기 글감</td><td>6-1 ~ 6-4</td></tr>
     <tr data-from="23:10" data-to="23:50"><td>23:10</td><td>7교시 스레드 자동 게시 · 아침 성과 메일</td><td>7-1 ~ 7-4</td></tr>
     <tr data-from="23:50" data-to="24:00"><td>23:50</td><td>마무리 · 2주 과제 안내</td><td>오늘 완료</td></tr>
   </table>
@@ -717,7 +759,7 @@ Claude가 고쳐 써 버리면 "고쳐 쓰지 말고 질문만 해 줘".
 </section>
 
 <section class="s" data-bg="black" data-t="6-1 키 넣기">
-  <div class="kick"><b>6-1</b>키는 집 열쇠입니다<button class="timer" data-min="5"></button></div>
+  <div class="kick"><b>6-1</b>키는 집 열쇠입니다<button class="timer" data-min="3"></button></div>
   <h2>API 키는 <kbd>.env</kbd> 파일에만</h2>
   <ol>
     <li class="f"><kbd>.env.example</kbd> 을 복사해 이름을 <kbd>.env</kbd> 로 → 메모장으로 열어 직접 붙여 넣기</li>
@@ -732,7 +774,7 @@ Claude가 고쳐 써 버리면 "고쳐 쓰지 말고 질문만 해 줘".
 </section>
 
 <section class="s" data-bg="white" data-t="6-2 링크 도구 만들기">
-  <div class="kick"><b>6-2</b>제휴 링크 도구 만들기<button class="timer" data-min="12"></button></div>
+  <div class="kick"><b>6-2</b>제휴 링크 도구 만들기<button class="timer" data-min="9"></button></div>
   <pre class="prompt">coupang-link 스킬대로 coupang.py를 만들어 줘.
 먼저 이 상품 주소 하나만 제휴 링크로 바꿔 보자: (쿠팡 상품 주소)</pre>
   <ol>
@@ -746,13 +788,29 @@ Claude가 고쳐 써 버리면 "고쳐 쓰지 말고 질문만 해 줘".
 결과 짧은 주소 형식은 강사 시연에서 실제로 나온 모양으로 말합니다.</aside>
 </section>
 
-<section class="s" data-bg="white" data-t="6-3 링크로 글까지">
-  <div class="kick"><b>6-3</b>링크로 스레드 글까지<button class="timer" data-min="8"></button></div>
-  <pre class="prompt">방금 만든 제휴 링크로 스레드 글 써 줘. 링크는 첫 답글용으로 따로 줘.
-다 쓰면 ad-check로 점검해 줘.</pre>
-  <p class="lt">키가 없는 분은 "(링크 붙여 넣기) 이 링크로 스레드 글 써 줘"로 똑같이 합니다.</p>
+<section class="s" data-bg="white" data-t="6-3 후기로 글감">
+  <div class="kick"><b>6-3</b>후기로 글감 만들기<button class="timer" data-min="7"></button></div>
+  <p>상품 페이지에서 <b>후기 20~30개를 직접 복사</b>해 붙여 넣기 <span class="lt">(캡처도 OK)</span></p>
+  <pre class="prompt">review-digest 스킬대로 아래 후기를 정리해 줘.
+장점·단점 TOP 3, 셀링포인트, 피해야 할 표현, 글감 3개.
+(여기에 후기 붙여 넣기)</pre>
+  <div class="row">
+    <div class="box f"><h3>단점도 꼭 봅니다</h3><p>"이런 분께는 안 맞아요"가 믿음을, 믿음이 클릭을 만듭니다.</p></div>
+    <div class="box f"><h3>자동 수집은 안 합니다</h3><p>쿠팡은 프로그램 접근을 막아요. 복사 30초면 충분.</p></div>
+  </div>
+  <div class="sig">글감 3개가 나오면 <span>6-3 완료</span></div>
+  <aside class="notes">쿠팡은 robots.txt마저 자동 요청을 "Access Denied"로 막습니다(2026-12-14 확인). 크롤러를 만들어 달라는 질문이 나오면 이 이유로 거절하는 게 맞습니다.
+후기 문장을 그대로 옮기면 남의 글을 가져다 쓰는 것이 됩니다. 스킬이 "내 말로 요약"하게 되어 있습니다.
+다른 곳 후기가 더 필요하면 "researcher한테 이 상품 블로그 후기 찾아 달라고 해 줘" (출처 포함).</aside>
+</section>
+
+<section class="s" data-bg="white" data-t="6-4 링크로 글까지">
+  <div class="kick"><b>6-4</b>링크로 스레드 글까지<button class="timer" data-min="6"></button></div>
+  <pre class="prompt">글감.md의 글감 중 하나와 방금 만든 제휴 링크로 스레드 글 써 줘.
+링크는 첫 답글용으로 따로 주고, 다 쓰면 ad-check로 점검해 줘.</pre>
+  <p class="lt">키가 없는 분은 "(링크 붙여 넣기) 이 링크로"로 똑같이 합니다.</p>
   <p>점검까지 통과한 글이 <em>7교시에 자동으로 올라갈 첫 글</em>입니다.</p>
-  <div class="sig">채팅에 <span>6-3 완료</span><small>6교시 결과물</small></div>
+  <div class="sig">채팅에 <span>6-4 완료</span><small>6교시 결과물</small></div>
 </section>
 
 <section class="s" data-bg="red" data-t="6교시 막힐 때">
@@ -761,7 +819,7 @@ Claude가 고쳐 써 버리면 "고쳐 쓰지 말고 질문만 해 줘".
     <tr><td>파이썬을 찾을 수 없다</td><td>Windows: Microsoft Store에서 Python / Mac: 터미널에 python3 → 설치 안내. 설치 후 창 다시 열기</td></tr>
     <tr><td>Invalid signature</td><td>오류를 그대로 Claude에게: "서명 시각을 GMT로 했는지 확인해 줘"</td></tr>
     <tr><td>HMAC signature is expired</td><td>내 컴퓨터 시계가 틀렸을 수 있음. 시간 자동 설정 켜기</td></tr>
-    <tr><td>권한이 없다는 오류</td><td>최종 승인 전이거나 키를 잘못 넣음. 직접 링크로 6-3 진행</td></tr>
+    <tr><td>권한이 없다는 오류</td><td>최종 승인 전이거나 키를 잘못 넣음. 직접 링크로 6-3부터 진행</td></tr>
     <tr><td>키를 채팅에 붙여 버렸다</td><td>그 키는 버리고 파트너스에서 새로 받기, 대화는 /clear</td></tr>
   </table>
   <aside class="notes">오류 문구 출처: 쿠팡 파트너스 API 가이드의 오류 예시(Invalid signature, Request is not authorized, HMAC signature is expired, HMAC format is invalid).</aside>
@@ -797,7 +855,7 @@ Gmail 앱 비밀번호: support.google.com/accounts/answer/185833 — 2단계 �
 
 <section class="s" data-bg="white" data-t="7-2 예약목록 승인">
   <div class="kick"><b>7-2</b>승인한 글만 올라갑니다<button class="timer" data-min="10"></button></div>
-  <pre class="prompt">6-3에서 쓴 글을 예약목록.csv에 내일 오전 9시로 넣어 줘. 넣기 전에 점검하고 전체를 보여 줘.</pre>
+  <pre class="prompt">6-4에서 쓴 글을 예약목록.csv에 내일 오전 9시로 넣어 줘. 넣기 전에 점검하고 전체를 보여 줘.</pre>
   <div class="row">
     <div class="box f"><h3>내가 할 일</h3><p>읽어 보고 <kbd>승인</kbd> 이라고 답하기</p></div>
     <div class="box f"><h3>규칙 (스킬에 적혀 있음)</h3><p>하루 최대 3개, 글 사이 2시간 이상, 링크는 첫 답글</p></div>
@@ -984,7 +1042,7 @@ const fiveIn=[...document.querySelectorAll('#five input')],names=['무엇을','�
 const fiveDraw=()=>{fiveout.firstChild.textContent=fiveIn.map((x,k)=>'['+names[k]+'] '+(x.value||'( )')).join('\n')};
 fiveout.prepend(document.createTextNode(''));fiveIn.forEach(x=>x.oninput=fiveDraw);fiveDraw();
 // 점검표, 세 번 고치기
-document.querySelectorAll('#chk .check').forEach(c=>c.onclick=()=>{c.classList.toggle('y');chkn.textContent=document.querySelectorAll('#chk .check.y').length});
+document.querySelectorAll('.check').forEach(c=>c.onclick=()=>{c.classList.toggle('y');const sec=c.closest('section');const n=sec.querySelectorAll('.check.y').length;sec.querySelectorAll('#chkn,.ckn').forEach(x=>x.textContent=n)});
 document.querySelectorAll('#dots span').forEach((d,k,a)=>d.onclick=()=>{const filled=a.filter(x=>x.classList.contains('y')).length;const n=(filled===k+1)?k:k+1;a.forEach((x,j)=>x.classList.toggle('y',j<n))});
 // 지금 시간 표시
 function sched(){const n=new Date(),m=n.getHours()*60+n.getMinutes();document.querySelectorAll('#sched tr[data-from]').forEach(r=>{const f=r.dataset.from.split(':'),t=r.dataset.to.split(':');r.classList.toggle('now',m>=f[0]*60+ +f[1]&&m<t[0]*60+ +t[1])})}
