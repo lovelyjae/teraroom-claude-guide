@@ -6,6 +6,8 @@ title: 클로드 왕초보 실무편 진행 가이드
 
 TERAROOM × CLAUDE 1기 · 2026-12-14 기준
 
+**[▶ 강의 슬라이드 열기](slides.html)** · 이 페이지는 강사용 진행 대본입니다.
+
 이 수업은 Claude Code를 씁니다. 수강생은 **앱 Code**(Claude 데스크톱 앱의 Code 탭)와 **CLI**(터미널) 중 하나를 고릅니다. 차이와 고르는 법, 강사 사전 공부 목록은 [앱 Code와 CLI, 뭐가 다르고 뭘 고를까](code-vs-cli.html)에, Windows 차이와 자주 나는 오류는 [Windows 수강생 안내](windows.html)에, 수강생에게 나눠 줄 CLAUDE.md·스킬·에이전트는 [수업용 시작 폴더](starter.html)에 있습니다. 아래 단계에서 **[앱]**, **[CLI]** 표시가 없는 부분은 둘이 같습니다.
 
 ## 수업 원칙과 진도 확인 방식
