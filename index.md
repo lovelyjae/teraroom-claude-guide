@@ -6,7 +6,7 @@ title: 클로드 왕초보 실무편 진행 가이드
 
 TERAROOM × CLAUDE 1기 · 2026-12-14 기준
 
-이 수업은 Claude Code를 씁니다. 수강생은 **앱 Code**(Claude 데스크톱 앱의 Code 탭)와 **CLI**(터미널) 중 하나를 고릅니다. 차이와 고르는 법, 강사 사전 공부 목록은 [앱 Code와 CLI, 뭐가 다르고 뭘 고를까](code-vs-cli.html)에, Windows 차이와 자주 나는 오류는 [Windows 수강생 안내](windows.html)에 있습니다. 아래 단계에서 **[앱]**, **[CLI]** 표시가 없는 부분은 둘이 같습니다.
+이 수업은 Claude Code를 씁니다. 수강생은 **앱 Code**(Claude 데스크톱 앱의 Code 탭)와 **CLI**(터미널) 중 하나를 고릅니다. 차이와 고르는 법, 강사 사전 공부 목록은 [앱 Code와 CLI, 뭐가 다르고 뭘 고를까](code-vs-cli.html)에, Windows 차이와 자주 나는 오류는 [Windows 수강생 안내](windows.html)에, 수강생에게 나눠 줄 CLAUDE.md·스킬·에이전트는 [수업용 시작 폴더](starter.html)에 있습니다. 아래 단계에서 **[앱]**, **[CLI]** 표시가 없는 부분은 둘이 같습니다.
 
 ## 수업 원칙과 진도 확인 방식
 
@@ -45,7 +45,7 @@ TERAROOM × CLAUDE 1기 · 2026-12-14 기준
 
 - ☐ 노트북이나 데스크톱 준비 (휴대폰·태블릿 불가)
 - ☐ Claude 유료 플랜 가입 (Pro 이상, 수강료 별도). 무료 플랜은 Code를 쓸 수 없음
-- ☐ 수업 폴더 만들기: **Windows는 `C:\claude-class`**(바탕 화면 말고), Mac은 바탕화면의 `claude-class`. 폴더 이름은 영어로
+- ☐ [수업용 시작 폴더(claude-class.zip)](starter.html)를 받아 압축 풀기: **Windows는 `C:\claude-class`**(바탕 화면 말고), Mac은 바탕화면의 `claude-class`
 - ☐ 도구 하나 고르기 (모르겠으면 앱, **Windows는 앱 권장**)
     - **[앱]** Claude 데스크톱 앱 설치·로그인 → 왼쪽 위 **Code** 탭 → 입력창 아래 폴더 아이콘 → **Open folder…**로 `claude-class` 열기
     - **[CLI]** Mac 터미널: `curl -fsSL https://claude.ai/install.sh | bash` / Windows PowerShell: `irm https://claude.ai/install.ps1 | iex` → 창을 닫고 새로 열기 → `claude-class` 폴더로 이동 → `claude` 입력 → 브라우저 로그인
