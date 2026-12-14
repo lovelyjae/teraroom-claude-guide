@@ -744,6 +744,44 @@ Claude가 고쳐 써 버리면 "고쳐 쓰지 말고 질문만 해 줘".
   </div>
 </section>
 
+<section class="s" data-bg="red" data-t="심화 맛보기 흐름">
+  <div class="kick"><b>심화 맛보기</b>2주 과제 D8~D13 · 원하는 분만</div>
+  <h2>쿠팡 링크에서<br>스레드 게시까지</h2>
+  <div class="row" style="align-items:stretch">
+    <div class="card f"><h3>① 링크</h3><p>쿠팡 상품 →<br>제휴&nbsp;링크<br><span class="lt">(API 또는 직접)</span></p></div>
+    <div class="card f"><h3>② 글</h3><p>write-post로 쓰고<br>ad-check로 점검</p></div>
+    <div class="card f"><h3>③ 확인</h3><p>내가 읽고<br>"올려"</p></div>
+    <div class="card f"><h3>④ 게시</h3><p>스레드에 올리고<br>링크는 첫 답글</p></div>
+  </div>
+  <p class="big f">자동은 ①②④만. <em>③은 꼭 사람이.</em></p>
+  <aside class="notes">완전 자동을 권하지 않는 이유: Meta 스팸 정책은 수동이든 자동이든 아주 잦은 게시를 금지하고, 광고 표시가 빠진 글이 자동으로 쌓이면 수익 몰수·제휴 중단 위험이 있습니다.
+가능하면 미리 만든 도구로 "상품 주소 → 게시"를 1번 시연(녹화본 권장). .env와 토큰이 화면에 나오지 않게.
+자세한 안내: automation.html</aside>
+</section>
+
+<section class="s" data-bg="white" data-t="심화 맛보기 조건">
+  <div class="kick"><b>심화 맛보기</b>시작 전에 알아 둘 것</div>
+  <div class="row">
+    <div class="box"><h3>쿠팡 API</h3><p>파트너스 <b>최종 승인</b> 뒤에 키가 나옵니다.</p><p class="lt">승인 전이면? 파트너스 사이트에서 링크를 직접 만들어 붙이면 나머지는 똑같습니다.</p></div>
+    <div class="box"><h3>스레드 API</h3><p>Meta 개발자 앱 + 내 계정 테스터 등록. 30~60분.</p><p class="lt">토큰은 60일마다 갱신. 글 500자, 링크 5개까지.</p></div>
+  </div>
+  <p class="big">링크를 직접 만들고 <em>스레드 앱 예약</em>만 써도<br>충분히 시작할 수 있습니다.</p>
+  <aside class="notes">쿠팡 승인 조건(블로그 기준 누적 판매 15만 원), 호출 한도, 공식 광고 문구는 강사가 파트너스 로그인 화면에서 확인한 내용으로 말합니다.
+Threads 앱 자체 예약 기능: 작성창 ··· → 예약(보도 기준, 최대 75일 앞).</aside>
+</section>
+
+<section class="s" data-bg="black" data-t="심화 맛보기 키 지키기">
+  <div class="kick"><b>심화 맛보기</b>키는 집 열쇠입니다</div>
+  <h2>API 키는 <kbd>.env</kbd> 파일에만</h2>
+  <ol>
+    <li class="f"><kbd>.env.example</kbd> 을 복사해 이름을 <kbd>.env</kbd> 로 → 메모장으로 열어 직접 붙여 넣기</li>
+    <li class="f">Claude에게는 "<kbd>.env</kbd>에 넣었어"라고만. <em>Claude도 못 읽게 막아 뒀습니다.</em></li>
+    <li class="f">채팅창 · 카톡방 · 화면 공유에 붙이지 않기</li>
+    <li class="f">실수로 붙였다면 그 키는 버리고 새로 발급</li>
+  </ol>
+  <aside class="notes">시작 폴더의 .claude/settings.json이 .env 읽기·고치기를 막습니다. .gitignore에도 넣어 두었습니다.</aside>
+</section>
+
 <section class="s" data-bg="yellow" data-t="Q 토큰이 빨리 닳는 이유">
   <div class="kick"><b>자주 받는 질문</b></div>
   <h2>Q. 내 사용량은<br>왜 이렇게 빨리 닳죠?</h2>
