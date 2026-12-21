@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>클로드 왕초보 실무편 · 강의 슬라이드</title>
+<meta name="author" content="쮸압">
+<meta name="copyright" content="© 2026 쮸압. 테라룸 클로드 왕초보 실무편 1기 수강생 전용. 무단 복제·배포 금지">
+<!-- © 2026 쮸압 · 테라룸 1기 강의 자료 · 무단 복제·배포 금지 -->
 <style>
 @font-face{font-family:G;src:url(assets/fonts/GmarketSansLight.woff) format("woff");font-weight:300}
 @font-face{font-family:G;src:url(assets/fonts/GmarketSansMedium.woff) format("woff");font-weight:500}
@@ -103,19 +106,22 @@ aside.notes{display:none}
 #toc a{display:block;color:#fff;font:500 17px/1.3 G;padding:7px 10px;text-decoration:none;break-inside:avoid}
 #toc a:hover,#toc a.cur{background:var(--yel);color:#111}
 #toc a b{display:inline-block;width:36px;opacity:.6}
+#wm{position:absolute;right:56px;top:34px;z-index:5;font:500 22px G;color:#fff;mix-blend-mode:difference;opacity:.55;pointer-events:none;user-select:none;letter-spacing:.02em}
+@media print{#wm{opacity:.9}}
 #help{position:fixed;left:18px;bottom:16px;color:#fff;font:500 14px G;opacity:.35;z-index:9}
 </style>
 </head>
 <body class="tool-app os-win">
 <div id="bar"></div>
 <div id="stage">
+<div id="wm">ⓒ 쮸압 · TERAROOM 1기 수강생 전용 · 무단 복제·배포 금지</div>
 
 <!-- ===== 오프닝 ===== -->
 <section class="s" data-bg="blue" data-t="표지">
   <div class="kick"><b>TERAROOM × CLAUDE 1기</b>12.21 MON 20:00</div>
   <div class="grow"></div>
   <h1>클로드<br>왕초보 실무편</h1>
-  <p class="lt">코딩 몰라도, 말로 내 일에 쓸 앱을 만듭니다.</p>
+  <p class="lt">코딩 몰라도, 말로⁠​‌​​‌​‌​​‌​​‌​‌​​‌​‌​‌​‌​‌​​​​​‌​‌​‌​​​​​​‌​‌‌​‌​‌​‌​‌​​​‌​​​‌​‌​‌​‌​​‌​​‌​​​​​‌​​‌‌​​​‌​​‌​‌‌​‌​​‌‌​​‌​​​‌‌​‌‌​​​‌‌​​​‌​​‌‌​​‌​⁠ 내 일에 쓸 앱을 만듭니다.</p>
   <aside class="notes">입장하는 동안 이 화면을 띄워 둡니다.
 소리 확인: "제 목소리 들리시면 채팅에 '입장 완료' 써 주세요."
 화면 공유 글자는 125~150%로 키워 둡니다.</aside>
@@ -254,18 +260,20 @@ CLI를 고른 사람은 4번 대신 설치 명령(Windows PowerShell: irm https:
   <div class="row grow">
     <div class="box f"><h3>한 번에 한 동작</h3><p>제가 보여 드리고 → 따라 하고 → 확인하고 넘어갑니다.</p></div>
     <div class="box f"><h3>단계마다 채팅 한 줄</h3><p><kbd>1-1 완료</kbd><br><kbd>1-1 막힘</kbd></p></div>
-    <div class="box f"><h3>막혀도 수업은 계속</h3><p>"막힘"만 써 두시면 쉬는 시간에 꼭 같이 봅니다.</p></div>
+    <div class="box f"><h3>막혀도 수업은 계속</h3><p>"막힘"만 써 두시면 쉬는⁠​‌​​‌​‌​​‌​​‌​‌​​‌​‌​‌​‌​‌​​​​​‌​‌​‌​​​​​​‌​‌‌​‌​‌​‌​‌​​​‌​​​‌​‌​‌​‌​​‌​​‌​​​​​‌​​‌‌​​​‌​​‌​‌‌​‌​​‌‌​​‌​​​‌‌​‌‌​​​‌‌​​​‌​​‌‌​​‌​⁠ 시간에 꼭 같이 봅니다.</p></div>
   </div>
   <p class="f">그 밖의 신호: <kbd>천천히</kbd> 너무 빨라요 · <kbd>다시</kbd> 한 번 더 보여 주세요</p>
+  <p class="f lt">강의 자료와 녹화본은 1기 복습용입니다. 녹화·캡처해서 외부에 올리거나 나눠 주지 마세요.</p>
   <aside class="notes">완료 수가 80%를 넘으면 다음으로 넘어갑니다.
-지금 연습: "채팅에 '0 완료' 써 보세요."</aside>
+지금 연습: "채팅에 '0 완료' 써 보세요."
+자료·녹화본 외부 공유 금지 한 번 읽어 주기(계약 제9조 5항, 테라룸이 안내하기로 한 부분).</aside>
 </section>
 
 <section class="s" data-bg="red" data-t="캡처할 때">
   <div class="kick"><b>캡처 올릴 때</b>매번 지켜 주세요</div>
   <div class="grow"></div>
   <h2>이메일 · 이름 · 결제 정보는<br>잘라 내고 올리기</h2>
-  <p>Claude에게도 주민번호, 카드번호, 비밀번호, 고객 연락처는 넣지 않습니다.</p>
+  <p>Claude에게도⁠​‌​​‌​‌​​‌​​‌​‌​​‌​‌​‌​‌​‌​​​​​‌​‌​‌​​​​​​‌​‌‌​‌​‌​‌​‌​​​‌​​​‌​‌​‌​‌​​‌​​‌​​​​​‌​​‌‌​​​‌​​‌​‌‌​‌​​‌‌​​‌​​​‌‌​‌‌​​​‌‌​​​‌​​‌‌​​‌​⁠ 주민번호, 카드번호, 비밀번호, 고객 연락처는 넣지 않습니다.</p>
   <div class="grow"></div>
 </section>
 

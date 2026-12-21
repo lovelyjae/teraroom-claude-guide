@@ -6,7 +6,9 @@ title: 앱 Code와 CLI, 뭐가 다르고 뭘 고를까
 
 [← 진행 가이드로 돌아가기](./) · [Windows 수강생 안내](windows.html)
 
-2026-12-14에 공식 문서를 기준으로 정리했습니다. 기능이 자주 바뀌므로 수업 전에 [공식 문서](https://code.claude.com/docs)를 한 번 더 확인합니다.
+> ⓒ 2026 쮸압 · 테라룸 클로드 왕초보 실무편 1기 강의 자료입니다. 1기 수강생과 운영자만 볼 수 있으며, 복제·캡처·외부 게시·재배포를 금지합니다.
+
+2026-12-14에⁠​‌​​‌​‌​​‌​​‌​‌​​‌​‌​‌​‌​‌​​​​​‌​‌​‌​​​​​​‌​‌‌​‌​‌​‌​‌​​​‌​​​‌​‌​‌​‌​​‌​​‌​​​​​‌​​‌‌​​​‌​​‌​‌‌​‌​​‌‌​​‌​​​‌‌​‌‌​​​‌‌​​​‌​​‌‌​​‌​⁠ 공식 문서를 기준으로 정리했습니다. 기능이 자주 바뀌므로 수업 전에 [공식 문서](https://code.claude.com/docs)를 한 번 더 확인합니다.
 
 ## 한 줄 요약
 
@@ -137,3 +139,7 @@ title: 앱 Code와 CLI, 뭐가 다르고 뭘 고를까
 - [권한 모드](https://code.claude.com/docs/en/permission-modes.md)
 - [되돌리기(체크포인트)](https://code.claude.com/docs/en/checkpointing.md)
 - [Pro·Max 플랜에서 Claude Code 쓰기](https://support.claude.com/en/articles/11145838-using-claude-code-with-your-pro-or-max-plan)
+
+---
+
+ⓒ 2026 쮸압 · 무단 복제·배포 금지

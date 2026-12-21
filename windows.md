@@ -6,7 +6,9 @@ title: Windows 수강생 안내와 자주 나는 오류
 
 [← 진행 가이드](./) · [앱 Code와 CLI 비교](code-vs-cli.html)
 
-2026-12-14에 공식 문서, Claude Code GitHub 이슈와 변경 기록, 국내 커뮤니티 질문을 확인해 정리했습니다. 수강생 대부분이 Windows라는 전제로 씁니다.
+> ⓒ 2026 쮸압 · 테라룸 클로드 왕초보 실무편 1기 강의 자료입니다. 1기 수강생과 운영자만 볼 수 있으며, 복제·캡처·외부 게시·재배포를 금지합니다.
+
+2026-12-14에⁠​‌​​‌​‌​​‌​​‌​‌​​‌​‌​‌​‌​‌​​​​​‌​‌​‌​​​​​​‌​‌‌​‌​‌​‌​‌​​​‌​​​‌​‌​‌​‌​​‌​​‌​​​​​‌​​‌‌​​​‌​​‌​‌‌​‌​​‌‌​​‌​​​‌‌​‌‌​​​‌‌​​​‌​​‌‌​​‌​⁠ 공식 문서, Claude Code GitHub 이슈와 변경 기록, 국내 커뮤니티 질문을 확인해 정리했습니다. 수강생 대부분이 Windows라는 전제로 씁니다.
 
 ## 결론 먼저
 
@@ -193,3 +195,7 @@ GitHub 이슈 (자동 종료된 것은 고쳐졌다는 뜻이 아님)
 국내 커뮤니티
 - [Windows 설치 따라 하기 (extrememanual)](https://extrememanual.net/60882)
 - 인프런 질문: [PATH](https://www.inflearn.com/community/questions/1829588) · [회사망](https://www.inflearn.com/community/questions/1830554) · [Git Bash](https://www.inflearn.com/questions/1799503)
+
+---
+
+ⓒ 2026 쮸압 · 무단 복제·배포 금지
