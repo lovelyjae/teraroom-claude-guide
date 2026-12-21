@@ -40,10 +40,11 @@ title: Windows 수강생 안내와 자주 나는 오류
 ## Windows 사전 점검 (수강생용 공지 문안)
 
 ```
-[Windows 사전 점검] 12/18(금)까지 해 주세요.
+[Windows 사전 점검] 라이브(12/21 월 20:00) 전에 해 주세요.
 
-1. 파일 탐색기에서 C 드라이브를 열고 claude-class 폴더를 만듭니다. (C:\claude-class)
-   바탕 화면에 만들지 마세요.
+1. 시작 폴더 claude-class.zip을 받아 마우스 오른쪽 → 압축 풀기 → 대상 칸을 C:\ 로 바꿉니다.
+   C:\claude-class 안에 CLAUDE.md가 보이면 성공입니다. (C:\claude-class\claude-class처럼 두 겹이면 안쪽 폴더를 C:\ 로 옮기세요)
+   바탕화면에 풀지 마세요.
 2. claude.com에서 Claude 데스크톱 앱(Windows)을 내려받아 설치하고 로그인합니다.
    유료 플랜(Pro 이상)이어야 Code 탭을 쓸 수 있습니다.
 3. 앱 왼쪽 위 Code 탭 → 입력창 아래 폴더 아이콘 → Open folder... → C:\claude-class 선택
